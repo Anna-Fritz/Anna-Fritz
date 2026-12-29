@@ -1,4 +1,4 @@
-<h2 align="left">Hello world 👋! <br>I'm Anna, a dedicated Fullstack Developer with a strong passion for UI/UX.</h2>
+<h2 align="left">Hello world 👋! <br>I'm Anna, a Fullstack Developer with a strong passion for UI/UX.</h2>
 
 ###
 
